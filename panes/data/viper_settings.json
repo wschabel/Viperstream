@@ -1,0 +1,16 @@
+{
+    "HUD_Settings": {
+        "HUD_Position_Lock": {
+            "height": 553,
+            "locked": false,
+            "width": 1402,
+            "x": 1151,
+            "y": -2
+        }
+    },
+    "TTS_Settings": {},
+    "General_Settings": {
+        "Broadcaster_ID": "1",
+        "Username": "SampleBroadcaster1"
+    }
+}
