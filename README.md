@@ -85,10 +85,10 @@ python -m pip install -r requirements.txt
 
 ### 5. Launch ViperStream
 
-Navigate to the parent directory containing the `Capstone` project folder.
+Navigate to the parent directory containing the `Viperstream` project folder.
 
 ```powershell
-python -m Capstone.viperstream
+python -m Viperstream.viperstream
 ```
 
 The text-to-speech engine may require additional initialization time during its first launch while necessary model files are downloaded.
